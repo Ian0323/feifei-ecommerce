@@ -103,17 +103,21 @@
             <ol class="space-y-2 text-sm leading-relaxed text-ink/80">
                 <li class="flex gap-2">
                     <span class="font-bold text-plum">1.</span>
-                    <span>家族近四個月內若有<span class="font-bold text-blush">喪事或重大事故</span>，請延後四個月後再行預約諮詢，以免影響諮詢效果。</span>
+                    <span>家族若有喪事，請<span class="font-bold text-blush">過百日後</span>再預約。若喪事在<span class="font-bold text-blush">近四個月內</span>，或本身有<span class="font-bold text-blush">重大疾病</span>，請<span class="font-bold text-blush">提前告知</span>（填在下方「想先讓非非知道的事」或私訊官方 LINE），以免影響諮詢。</span>
                 </li>
                 <li class="flex gap-2">
                     <span class="font-bold text-plum">2.</span>
-                    <span>本服務以<span class="font-bold text-plum">線上視訊</span>進行。請依下方匯款資訊完成匯款、回填帳號末五碼，並將<span class="font-bold text-blush">匯款截圖私訊官方 LINE</span>以利核對。</span>
+                    <span>本服務以<span class="font-bold text-plum">線上視訊</span>進行（如想現場諮詢，請先私訊官方 LINE 詢問）。請依下方匯款資訊完成匯款、回填帳號末五碼，並將<span class="font-bold text-blush">匯款截圖私訊官方 LINE</span>以利核對。</span>
+                </li>
+                <li class="flex gap-2">
+                    <span class="font-bold text-plum">3.</span>
+                    <span>諮詢當天請<span class="font-bold text-plum">準備紙筆</span>，記下拜拜需要的供品；並請<span class="font-bold text-plum">衣著整齊</span>，勿在床上視訊。</span>
                 </li>
             </ol>
             <label class="mt-4 flex cursor-pointer items-start gap-3 rounded-xl border-2 border-plum/40 bg-white p-3.5 transition hover:bg-plum/5">
                 <input type="checkbox" id="field-agree" class="mt-0.5 h-5 w-5 flex-shrink-0 cursor-pointer accent-plum">
                 <span class="text-sm font-medium leading-relaxed text-ink">
-                    我已閱讀上述預約須知，並確認家族近四個月內<span class="font-bold text-blush">無喪事或重大事故</span>
+                    我已閱讀上述預約須知，確認家族喪事<span class="font-bold text-blush">已過百日</span>；若近四個月內有喪事或本身有重大疾病，會<span class="font-bold text-blush">提前告知</span>
                 </span>
             </label>
             <p class="mt-2 text-center text-xs text-ink/45">未勾選將無法送出預約</p>
@@ -123,12 +127,13 @@
         <div class="mb-6 rounded-2xl border-2 border-plum/30 bg-white/80 p-5">
             <h2 id="service-card-title" class="text-xl font-bold text-ink">非非療癒系問事</h2>
             <p id="service-card-description" class="mt-2 text-sm leading-relaxed text-ink/75">
-                由武財公開文，非非傳達旨意，針對目前遇到的問題給予方向指引。
+                武財公會開文看您這幾個月的運勢，最後針對您想問的問題，由非非傳達武財公給的方向指引。
             </p>
             <ul id="service-card-benefits" class="mt-3 space-y-1.5 text-sm text-ink/75">
-                <li class="flex gap-2"><span class="text-plum">•</span><span>武財公會指引參拜的神明及準備的供品</span></li>
-                <li class="flex gap-2"><span class="text-plum">•</span><span>還有合適的土地公</span></li>
-                <li class="flex gap-2"><span class="text-plum">•</span><span>全程以<span class="font-medium text-plum">線上視訊</span>方式進行</span></li>
+                <li class="flex gap-2"><span class="text-plum">•</span><span>近幾個月運勢：事業／財運／姻緣／健康</span></li>
+                <li class="flex gap-2"><span class="text-plum">•</span><span>針對您最後提問的問題給予方向指引</span></li>
+                <li class="flex gap-2"><span class="text-plum">•</span><span>指引要參拜的主神、您專屬的土地公，以及要準備的拜拜供品</span></li>
+                <li class="flex gap-2"><span class="text-plum">•</span><span>全程以線上視訊方式進行</span></li>
             </ul>
             <div class="mt-4 flex items-baseline gap-2">
                 <span id="service-card-price" class="text-2xl font-bold text-plum">NT$3,800</span>
@@ -255,6 +260,11 @@
                             <span class="block rounded-xl border border-ink/10 bg-white px-4 py-3 text-center text-sm transition peer-checked:border-plum peer-checked:bg-plum peer-checked:font-bold peer-checked:text-white">姻緣</span>
                         </label>
                         <label class="cursor-pointer">
+                            <input type="radio" name="inquiry-direction" value="健康"
+                                class="peer sr-only" onchange="toggleInquiryDirectionOther()">
+                            <span class="block rounded-xl border border-ink/10 bg-white px-4 py-3 text-center text-sm transition peer-checked:border-plum peer-checked:bg-plum peer-checked:font-bold peer-checked:text-white">健康</span>
+                        </label>
+                        <label class="cursor-pointer">
                             <input type="radio" name="inquiry-direction" value="學業"
                                 class="peer sr-only" onchange="toggleInquiryDirectionOther()">
                             <span class="block rounded-xl border border-ink/10 bg-white px-4 py-3 text-center text-sm transition peer-checked:border-plum peer-checked:bg-plum peer-checked:font-bold peer-checked:text-white">學業</span>
@@ -264,7 +274,7 @@
                                 class="peer sr-only" onchange="toggleInquiryDirectionOther()">
                             <span class="block rounded-xl border border-ink/10 bg-white px-4 py-3 text-center text-sm transition peer-checked:border-plum peer-checked:bg-plum peer-checked:font-bold peer-checked:text-white">家庭</span>
                         </label>
-                        <label class="cursor-pointer">
+                        <label class="col-span-2 cursor-pointer">
                             <input type="radio" name="inquiry-direction" value="其他"
                                 class="peer sr-only" onchange="toggleInquiryDirectionOther()">
                             <span class="block rounded-xl border border-ink/10 bg-white px-4 py-3 text-center text-sm transition peer-checked:border-plum peer-checked:bg-plum peer-checked:font-bold peer-checked:text-white">其他</span>
@@ -278,7 +288,7 @@
                 </fieldset>
                 <div>
                     <label class="mb-1 block text-sm font-medium text-ink/80">想先讓非非知道的事（選填）</label>
-                    <textarea id="field-notes" rows="3" placeholder="簡單描述您的狀況，讓諮詢更有效率"
+                    <textarea id="field-notes" rows="3" placeholder="簡單描述您的狀況；近四個月內有喪事或本身有重大疾病，也請在這裡告知"
                         class="w-full rounded-xl border border-ink/10 bg-white px-4 py-3 text-sm transition"></textarea>
                 </div>
 
@@ -436,6 +446,13 @@
                         class="mt-4 w-full rounded-xl bg-plum py-3.5 text-sm font-bold text-white transition hover:bg-plum/90 active:scale-[0.98]">
                         前往官方 LINE 傳匯款截圖
                     </button>
+                </div>
+                <div class="mt-4 rounded-xl border border-gold/30 bg-gold/5 p-4 text-left">
+                    <p class="text-sm font-bold text-plum">📝 諮詢當天請準備</p>
+                    <ul class="mt-2 space-y-1 text-sm leading-relaxed text-ink/75">
+                        <li>✅ 紙筆，記下拜拜需要的供品</li>
+                        <li>✅ 衣著整齊，勿在床上視訊</li>
+                    </ul>
                     <p id="official-line-fallback-hint" class="mt-2 hidden text-xs leading-relaxed text-ink/50">
                         官方 LINE 連結尚未設定。請先記下預約編號，再私訊官方帳號並附上匯款截圖。
                     </p>
@@ -503,8 +520,13 @@
             price: 3800,
             priceDisplay: 'NT$3,800',
             summary: '一次線上視訊問事',
-            description: '由武財公開文，非非傳達旨意，針對目前遇到的問題給予方向指引。',
-            benefits: ['武財公指引方向', '選擇一次預約日期與時段', '全程以線上視訊方式進行']
+            description: '武財公會開文看您這幾個月的運勢，最後針對您想問的問題，由非非傳達武財公給的方向指引。',
+            benefits: [
+                '近幾個月運勢：事業／財運／姻緣／健康',
+                '針對您最後提問的問題給予方向指引',
+                '指引要參拜的主神、您專屬的土地公，以及要準備的拜拜供品',
+                '全程以線上視訊方式進行'
+            ]
         },
         guidance: {
             id: 'guidance',
